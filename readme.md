@@ -27,6 +27,7 @@ Stock market & options trading platforms, tools, and resources for investors and
 - [Zacks](https://www.zacks.com/) - Stock research, analyst rankings, and investment insights.
 - [Seeking Alpha](https://seekingalpha.com/) - Crowd-sourced analyst insights and stock ideas. (Affiliate available)
 - [Morningstar](https://www.morningstar.com/) - In-depth research on stocks, funds, and portfolios.
+- [StockTipsArena](https://stocktipsarena.com/) - Collects published stock calls on NSE-listed (India) companies. Calls are extracted automatically and may contain errors. It also has a stock screener; full screen results and the screen builder need a paid plan.
 
 ## 🧮 Options Trading Tools
 
