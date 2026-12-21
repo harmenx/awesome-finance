@@ -27,6 +27,7 @@ Stock market & options trading platforms, tools, and resources for investors and
 - [Zacks](https://www.zacks.com/) - Stock research, analyst rankings, and investment insights.
 - [Seeking Alpha](https://seekingalpha.com/) - Crowd-sourced analyst insights and stock ideas. (Affiliate available)
 - [Morningstar](https://www.morningstar.com/) - In-depth research on stocks, funds, and portfolios.
+- [QuantDinger](https://quantdinger.com/) - Backtest Python strategies on historical market data and follow simulated trades in a self-hosted workspace.
 
 ## 🧮 Options Trading Tools
 
