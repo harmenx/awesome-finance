@@ -24,6 +24,7 @@ Stock market & options trading platforms, tools, and resources for investors and
 
 - [TradingView](https://www.tradingview.com/) - Advanced charting, social trading, and technical analysis. (Affiliate program)
 - [Finviz](https://finviz.com/) - Free and premium stock screener with customizable filters.
+- [TraderSight](https://www.tradersight.com/) - End-of-day U.S. stock and ETF screener for reviewing swing-trade setups and daily charts.
 - [Zacks](https://www.zacks.com/) - Stock research, analyst rankings, and investment insights.
 - [Seeking Alpha](https://seekingalpha.com/) - Crowd-sourced analyst insights and stock ideas. (Affiliate available)
 - [Morningstar](https://www.morningstar.com/) - In-depth research on stocks, funds, and portfolios.
