@@ -43,6 +43,7 @@ Stock market & options trading platforms, tools, and resources for investors and
 - [Quandl](https://www.quandl.com/) - Financial, economic, and alternative datasets. (Affiliate program)
 - [Polygon.io](https://polygon.io/) - Real-time and historical market data APIs.
 - [Tiingo](https://www.tiingo.com/) - Affordable financial data and APIs.
+- [Sidechair](https://sidechair.trading/) - Browser charts for stocks, futures and crypto with bar replay and a Pine Script strategy tester.
 
 ## 🤖 AI & Automation Tools
 
